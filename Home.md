@@ -1,5 +1,5 @@
 # Project Information
-
+[프로젝트 정보 바로가기](https://github.com/Kim-Gyuri/bookstore/wiki/Project-Information)
 # API Doc
 # ERD
 [ERD 바로가기](https://github.com/Kim-Gyuri/bookstore/wiki/ERD)
