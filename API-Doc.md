@@ -7,7 +7,7 @@
 - 로그아웃
 - 마이페이지 (개인정보 조회)
 
-# 회원가입
+# ✅ 회원가입
 ### request-fields
 
 Path | Type | Description
@@ -48,7 +48,7 @@ Content-Length: 39
 Response Body : 이미 존재하는 아이디입니다.
 ```
 
-# 로그인
+# ✅ 로그인
 ### request-fields
 
 Path | Type | Description
@@ -82,7 +82,7 @@ Content-Length : 59
 Response Body : 아이디 또는 비밀번호가 일치하지 않습니다.
 ```
 
-# 로그아웃
+# ✅ 로그아웃
 ### Example request
 ```
 POST /api/users/logout
@@ -95,7 +95,7 @@ Response Body : {"success":true,"message":"logout success!"}
 ```
 
 
-# 마이페이지
+# ✅ 마이페이지
 ## 회원 정보 조회
 ### Example request
 ```
