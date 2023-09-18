@@ -16,3 +16,4 @@
 # 동작 영상
 [브라우저에서 실행했을 때 화면영상](https://github.com/Kim-Gyuri/bookstore/wiki/%EB%8F%99%EC%9E%91-%EC%98%81%EC%83%81)
 # 회고 
+[회고 보러가기](https://github.com/Kim-Gyuri/bookstore/wiki/%ED%9A%8C%EA%B3%A0)
