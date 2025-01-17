@@ -3,6 +3,7 @@
 - 장바구니에 담긴 상품 삭제
 
 # ✅ 장바구니 조회
+구매한 상품 조회
 ### request-fields
 Path | Type | Description
 -- | -- | --
@@ -38,7 +39,8 @@ RESPONSE BODY
 ]
 ```
 
-# ✅ 장바구니에 상품 담기
+# ✅ 상품 구매
+장바구니에 상품 담기
 ### request-fields
 Path | Type | Description
 -- | -- | --
@@ -60,7 +62,8 @@ HTTP 200 ok
 }
 ```
 
-# ✅ 장바구니에 담긴 상품 삭제
+# ✅ 구매 취소
+장바구니에 담긴 상품 삭제
 ### request-fields
 Path | Type | Description
 -- | -- | --
