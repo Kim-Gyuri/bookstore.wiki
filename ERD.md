@@ -1,5 +1,5 @@
 # 📌 ERD
-![erd 제출용](https://github.com/Kim-Gyuri/bookstore/assets/57389368/0627e85d-5a00-4fca-bc88-f6afa91e2625) <br><br>
+![book](https://github.com/user-attachments/assets/f88578d5-62ec-4fa9-9ebb-525d056c5428)
 
 > 엔티티 매핑관계는 다음과 같이 정의하였다.
 
